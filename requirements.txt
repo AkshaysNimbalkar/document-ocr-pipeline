@@ -1,0 +1,26 @@
+# --- Core ---
+Pillow>=10.0
+opencv-python-headless>=4.8
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+python-dotenv>=1.0
+pydantic>=2.10
+pydantic-settings>=2.0
+
+# --- OCR & Vision ---
+paddleocr>=3.0.0
+paddlepaddle>=3.0.0b1
+pdf2image>=1.16
+
+# --- LayoutReader (HuggingFace model) ---
+transformers>=4.40
+torch>=2.0
+
+# --- VLM (Vision-Language Model calls) ---
+langchain-core>=0.3.0
+langchain-openai>=0.3.0
+
+# --- Jupyter ---
+jupyter>=1.0
+ipykernel>=6.0
